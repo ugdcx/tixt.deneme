@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELYA CAFE - Smart Restaurant System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="login-container">
+        <div class="login-card">
+            <header class="login-header">
+                <img src="assets/logo.svg" alt="ELYA CAFE Logo" class="logo">
+                <h1>ELYACAFE – Smart Restaurant System</h1>
+                <p>Please log in with your assigned role</p>
+            </header>
+
+            <section class="role-selection">
+                <button class="role-btn active" data-role="cashier" aria-label="Cashier">
+                    <img src="assets/cash-register.svg" alt="Cashier icon" class="role-icon">
+                    <span>Cashier</span>
+                </button>
+                <button class="role-btn" data-role="waiter" aria-label="Waiter">
+                    <img src="assets/waiter.svg" alt="Waiter icon" class="role-icon">
+                    <span>Waiter</span>
+                </button>
+                <button class="role-btn" data-role="kitchen" aria-label="Kitchen">
+                    <img src="assets/chef-hat.svg" alt="Kitchen icon" class="role-icon">
+                    <span>Kitchen</span>
+                </button>
+                <button class="role-btn" data-role="manager" aria-label="Manager">
+                    <img src="assets/briefcase.svg" alt="Manager icon" class="role-icon">
+                    <span>Manager</span>
+                </button>
+            </section>
+
+            <form class="login-form" novalidate>
+                <div class="form-group">
+                    <label for="username" class="sr-only">Email / Username</label>
+                    <input type="text" id="username" placeholder="Email / Username" required aria-label="Email or Username">
+                </div>
+                <div class="form-group password-group">
+                    <label for="password" class="sr-only">Password</label>
+                    <input type="password" id="password" placeholder="Password" required aria-label="Password">
+                    <button type="button" id="toggle-password" aria-label="Show password">
+                        <img src="assets/eye.svg" alt="Show/hide password icon">
+                    </button>
+                </div>
+                <div id="error-messages" class="error-container"></div>
+                <button type="submit" class="btn-login">Login</button>
+            </form>
+
+            <section class="login-extras">
+                <a href="#" class="forgot-password">Forgot Password?</a>
+            </section>
+
+            <footer class="login-footer">
+                <div class="footer-controls">
+                    <div class="language-selector">
+                        <label for="language" class="sr-only">Language</label>
+                        <select id="language" aria-label="Select language">
+                            <option value="en">English</option>
+                            <option value="tr">Turkish</option>
+                        </select>
+                    </div>
+                    <div class="theme-toggle">
+                        <label for="theme-switch" class="sr-only">Toggle dark/light mode</label>
+                        <input type="checkbox" id="theme-switch" aria-label="Toggle dark and light mode">
+                        <span class="slider"></span>
+                    </div>
+                </div>
+                <div class="footer-text">
+                    <p>Powered by HAAUB Technologies</p>
+                    <p>&copy; 2025</p>
+                </div>
+            </footer>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
